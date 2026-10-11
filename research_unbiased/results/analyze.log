@@ -1,0 +1,81 @@
+loaded 20 cells from /media/varad/D/Varad/ResearchCodes/TurboQuant/research_unbiased/results/raw_errors.csv
+
+== summary (mean [95% boot CI], Holm p) ==
+d=64 b=2 mse  mean=-0.00006 [-0.00043,+0.00031] var=0.001775 p=0.749 p_holm=1 npow=139
+d=64 b=2 prod mean=-0.00042 [-0.00125,+0.00041] var=0.008921 p=0.319 p_holm=1 npow=700
+d=64 b=3 mse  mean=-0.00000 [-0.00020,+0.00020] var=0.000521 p=0.973 p_holm=1 npow=41
+d=64 b=3 prod mean=+0.00035 [-0.00011,+0.00081] var=0.002826 p=0.137 p_holm=1 npow=222
+d=64 b=4 mse  mean=+0.00004 [-0.00006,+0.00014] var=0.000141 p=0.458 p_holm=1 npow=11
+d=64 b=4 prod mean=-0.00015 [-0.00040,+0.00011] var=0.000826 p=0.255 p_holm=1 npow=65
+d=64 b=6 mse  mean=+0.00000 [-0.00003,+0.00003] var=0.000012 p=0.814 p_holm=1 npow=1
+d=64 b=6 prod mean=-0.00003 [-0.00010,+0.00004] var=0.000060 p=0.406 p_holm=1 npow=5
+d=64 b=8 mse  mean=-0.00001 [-0.00002,+0.00000] var=0.000002 p=0.218 p_holm=1 npow=0
+d=64 b=8 prod mean=-0.00000 [-0.00003,+0.00002] var=0.000007 p=0.856 p_holm=1 npow=1
+d=128 b=2 mse  mean=+0.00001 [-0.00026,+0.00028] var=0.000911 p=0.918 p_holm=1 npow=72
+d=128 b=2 prod mean=-0.00035 [-0.00093,+0.00024] var=0.004453 p=0.245 p_holm=1 npow=349
+d=128 b=3 mse  mean=+0.00005 [-0.00009,+0.00019] var=0.000266 p=0.528 p_holm=1 npow=21
+d=128 b=3 prod mean=+0.00010 [-0.00023,+0.00044] var=0.001425 p=0.549 p_holm=1 npow=112
+d=128 b=4 mse  mean=+0.00003 [-0.00005,+0.00010] var=0.000073 p=0.5 p_holm=1 npow=6
+d=128 b=4 prod mean=-0.00005 [-0.00023,+0.00013] var=0.000413 p=0.588 p_holm=1 npow=32
+d=128 b=6 mse  mean=-0.00002 [-0.00005,-0.00000] var=0.000006 p=0.0389 p_holm=1 npow=1
+d=128 b=6 prod mean=-0.00001 [-0.00006,+0.00004] var=0.000031 p=0.737 p_holm=1 npow=2
+d=128 b=8 mse  mean=-0.00000 [-0.00001,+0.00001] var=0.000001 p=0.888 p_holm=1 npow=0
+d=128 b=8 prod mean=+0.00001 [-0.00001,+0.00003] var=0.000004 p=0.293 p_holm=1 npow=0
+d=256 b=2 mse  mean=-0.00002 [-0.00021,+0.00017] var=0.000461 p=0.872 p_holm=1 npow=36
+d=256 b=2 prod mean=+0.00012 [-0.00029,+0.00054] var=0.002244 p=0.557 p_holm=1 npow=176
+d=256 b=3 mse  mean=-0.00000 [-0.00011,+0.00010] var=0.000134 p=0.936 p_holm=1 npow=10
+d=256 b=3 prod mean=+0.00002 [-0.00021,+0.00026] var=0.000719 p=0.867 p_holm=1 npow=56
+d=256 b=4 mse  mean=-0.00002 [-0.00007,+0.00003] var=0.000037 p=0.433 p_holm=1 npow=3
+d=256 b=4 prod mean=-0.00018 [-0.00031,-0.00005] var=0.000210 p=0.00643 p_holm=0.257 npow=17
+d=256 b=6 mse  mean=+0.00000 [-0.00001,+0.00002] var=0.000003 p=0.841 p_holm=1 npow=0
+d=256 b=6 prod mean=+0.00002 [-0.00002,+0.00005] var=0.000015 p=0.258 p_holm=1 npow=1
+d=256 b=8 mse  mean=+0.00000 [-0.00000,+0.00001] var=0.000000 p=0.256 p_holm=1 npow=0
+d=256 b=8 prod mean=+0.00000 [-0.00001,+0.00001] var=0.000002 p=0.785 p_holm=1 npow=0
+d=512 b=2 mse  mean=-0.00001 [-0.00014,+0.00012] var=0.000229 p=0.866 p_holm=1 npow=18
+d=512 b=2 prod mean=+0.00023 [-0.00006,+0.00052] var=0.001101 p=0.121 p_holm=1 npow=86
+d=512 b=3 mse  mean=+0.00005 [-0.00002,+0.00012] var=0.000067 p=0.149 p_holm=1 npow=5
+d=512 b=3 prod mean=+0.00014 [-0.00003,+0.00030] var=0.000363 p=0.111 p_holm=1 npow=29
+d=512 b=4 mse  mean=-0.00002 [-0.00006,+0.00001] var=0.000019 p=0.212 p_holm=1 npow=1
+d=512 b=4 prod mean=-0.00001 [-0.00010,+0.00008] var=0.000106 p=0.789 p_holm=1 npow=8
+d=512 b=6 mse  mean=+0.00000 [-0.00001,+0.00001] var=0.000002 p=0.525 p_holm=1 npow=0
+d=512 b=6 prod mean=-0.00001 [-0.00003,+0.00002] var=0.000008 p=0.622 p_holm=1 npow=1
+d=512 b=8 mse  mean=-0.00000 [-0.00001,+0.00000] var=0.000000 p=0.327 p_holm=1 npow=0
+d=512 b=8 prod mean=-0.00000 [-0.00001,+0.00001] var=0.000001 p=0.489 p_holm=1 npow=0
+
+== slopes log(var)~log(d) ==
+mse  b=2 slope=-0.985 [-1.018,-0.952] R2=1.000 p=6.02e-05
+mse  b=3 slope=-0.985 [-1.000,-0.970] R2=1.000 p=1.21e-05
+mse  b=4 slope=-0.975 [-0.999,-0.951] R2=1.000 p=3.35e-05
+mse  b=6 slope=-0.970 [-1.014,-0.927] R2=1.000 p=0.000109
+mse  b=8 slope=-0.940 [-0.974,-0.906] R2=1.000 p=7e-05
+prod b=2 slope=-1.004 [-1.028,-0.981] R2=1.000 p=2.87e-05
+prod b=3 slope=-0.986 [-0.989,-0.984] R2=1.000 p=2.92e-07
+prod b=4 slope=-0.986 [-1.001,-0.970] R2=1.000 p=1.29e-05
+prod b=6 slope=-0.981 [-0.991,-0.972] R2=1.000 p=4.83e-06
+prod b=8 slope=-0.948 [-0.985,-0.911] R2=1.000 p=8.38e-05
+
+== paired Wilcoxon on |err| ==
+d=64 b=2 W=2.13e+08 p=0 p_holm=0 cliff=-0.464 meddiff=-0.03248
+d=64 b=3 W=1.99e+08 p=0 p_holm=0 cliff=-0.487 meddiff=-0.01871
+d=64 b=4 W=1.87e+08 p=0 p_holm=0 cliff=-0.503 meddiff=-0.01038
+d=64 b=6 W=2.19e+08 p=0 p_holm=0 cliff=-0.457 meddiff=-0.00257
+d=64 b=8 W=2.6e+08 p=0 p_holm=0 cliff=-0.409 meddiff=-0.00078
+d=128 b=2 W=2.18e+08 p=0 p_holm=0 cliff=-0.453 meddiff=-0.02268
+d=128 b=3 W=2.04e+08 p=0 p_holm=0 cliff=-0.474 meddiff=-0.01318
+d=128 b=4 W=1.93e+08 p=0 p_holm=0 cliff=-0.492 meddiff=-0.00733
+d=128 b=6 W=2.21e+08 p=0 p_holm=0 cliff=-0.456 meddiff=-0.00184
+d=128 b=8 W=2.55e+08 p=0 p_holm=0 cliff=-0.418 meddiff=-0.00058
+d=256 b=2 W=2.16e+08 p=0 p_holm=0 cliff=-0.463 meddiff=-0.01595
+d=256 b=3 W=2.03e+08 p=0 p_holm=0 cliff=-0.475 meddiff=-0.00937
+d=256 b=4 W=1.9e+08 p=0 p_holm=0 cliff=-0.499 meddiff=-0.00522
+d=256 b=6 W=2.25e+08 p=0 p_holm=0 cliff=-0.448 meddiff=-0.00130
+d=256 b=8 W=2.56e+08 p=0 p_holm=0 cliff=-0.413 meddiff=-0.00042
+d=512 b=2 W=2.19e+08 p=0 p_holm=0 cliff=-0.457 meddiff=-0.01119
+d=512 b=3 W=2.02e+08 p=0 p_holm=0 cliff=-0.479 meddiff=-0.00672
+d=512 b=4 W=1.9e+08 p=0 p_holm=0 cliff=-0.497 meddiff=-0.00374
+d=512 b=6 W=2.21e+08 p=0 p_holm=0 cliff=-0.453 meddiff=-0.00094
+d=512 b=8 W=2.56e+08 p=0 p_holm=0 cliff=-0.413 meddiff=-0.00030
+
+wrote /media/varad/D/Varad/ResearchCodes/TurboQuant/research_unbiased/results/summary.csv, paired.csv, slopes.csv, stats.json
+figures in /media/varad/D/Varad/ResearchCodes/TurboQuant/research_unbiased/figures
+EXIT=0

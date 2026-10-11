@@ -1,0 +1,20 @@
+dimensions: [64, 128, 256, 512]
+bit_widths: [2, 3, 4, 6, 8]
+n_pairs_per_rep: 10000
+seeds: [0, 1, 2, 3, 4]
+batch_size: 2000
+density: gaussian
+device: cpu
+out_raw: research_unbiased/results/raw_errors.csv
+out_manifest: research_unbiased/results/manifest.json
+# Seed derivation (deterministic, logged in manifest + CSV):
+#   cell_index = ((d_idx * n_bits + b_idx) * n_seeds + rep)
+#   x_seed = 10000 + 2*cell_index, y_seed = 10000 + 2*cell_index + 1
+#   qseed  = 5000 + cell_index   (shared Pi family for MSE and Prod in that cell-rep)
+# Matched-bits rule: MSE(d, b) vs Prod(d, b) where Prod = (b-1)-bit MSE + 1-bit QJL.
+bootstrap_resamples: 10000
+bootstrap_seed: 12345
+target_bias: 0.01
+alpha: 0.05
+power: 0.8
+representative_cell: {d: 256, b: 3}
