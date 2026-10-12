@@ -1,3 +1,7 @@
 
 .venv/
 __pycache__/
+
+.venv/
+research_unbiased/results/raw_errors.csv
+data/glove.6B.200d.txt
